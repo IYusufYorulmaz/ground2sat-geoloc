@@ -6,3 +6,4 @@ data/
 __pycache__/
 .env
 kaggle.json
+.ipynb_checkpoints/
