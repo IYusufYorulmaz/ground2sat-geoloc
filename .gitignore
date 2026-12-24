@@ -1,0 +1,8 @@
+data/
+*.zip
+*.pt
+*.pth
+*.onnx
+__pycache__/
+.env
+kaggle.json
