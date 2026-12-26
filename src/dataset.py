@@ -9,6 +9,7 @@ def make_tf(h, w):
         transforms.ToTensor(),
         transforms.Normalize(IMAGENET_MEAN, IMAGENET_STD),
     ])
+    
 class CVUSADataset(Dataset):
     def __init__(self, df, root, sat_col, grd_tf, sat_tf):
         self.df = df.reset_index(drop=True)
